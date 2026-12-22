@@ -1,0 +1,1 @@
+import os,re;os.chdir('/input');i,=os.listdir();open('/output/'+i[:-2]+'out','w').write(str(sum(map(int,re.findall(r'took=(\d{1,30})ms',open(i).read())))))
